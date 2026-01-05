@@ -1,0 +1,8 @@
+Compile:
+javac -d out src/model/*.java src/server/*.java src/client/*.java src/db/*.java
+
+Run Server:
+java -cp out server.CalculatorServer
+
+Run Client:
+java -cp out client.CalculatorClient
